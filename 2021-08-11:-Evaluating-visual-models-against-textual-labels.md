@@ -1,6 +1,6 @@
 - **Visual models versus textual labels.**
 I have performed a [quantitative](https://docs.google.com/spreadsheets/d/1FVc_C0EK_gl9QahBYmaMOGk8ccN-aROEB5buCrpIBqU/edit?usp=sharing)
-and qualitative evaluation of the CNN (VGG) network and multiple [CLIP](https://openai.com/blog/clip/) variants by comparing the outputs of the visual networks to the extracted text labels;
+and [qualitative](https://drive.google.com/file/d/17hQ5_5KZ2FoKgWkIZls5GiSffIPN9vTR/view?usp=sharing) evaluation of the CNN (VGG) network and multiple [CLIP](https://openai.com/blog/clip/) variants by comparing the outputs of the visual networks to the extracted text labels;
 see the Google sheet for more details on the experimental set-up.
 The main conclusions are that while the CNN has a slight edge over CLIP, but the latter has the benefits of
 being able to predict new words and arguably offers better generalization on other datasets.
@@ -13,11 +13,9 @@ In retrospect this makes sense, since speech does contain information that is mo
 There are two very related tasks:
 ⅰ. multiple instance learning (in the machine learning community) and
 ⅱ. weakly-supervised object localization (in the computer vision community).
-(However, the task is weakly supervised in two senses:
-ⅰ. the labels are weak;
-ⅱ. the localization is unknown.)
-In fact, I have recently learnt that in computer vision, there is also the task of weakly supervised object _detection_, which is subtly different from localization;
-a friend of mine, who worked on these tasks, summarized the difference as follows:
+(However, our task is even more difficult than those problems as it is weakly supervised in two senses: the labels are weak and the localization is unknown.)
+I have recently learned that in computer vision, there is also the task of weakly supervised object _detection_, which is subtly different from localization;
+a friend of mine, who worked along these directions, summarized the difference as follows:
 > * WSOL = in ImageNet-like images (~1 central object instance per image) where you know the image category, find the corresponding bounding box. Since these papers essentially aim to predict the ‘missing’ bounding boxes in imagenet-like images, they use just bbox-overlap based evaluation, instead of full-fledged detector evaluation.
 > * WSOD = learn a detector based on image-wise labels, in complex scenes. The output is a typical object detector, and, the main evaluation is based on mAP, etc (ie. standard detection metrics)
 - **Last layer and loss function.**
