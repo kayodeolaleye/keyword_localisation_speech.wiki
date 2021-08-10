@@ -26,5 +26,5 @@ I have also found an argument for softmax in this article:
 >
 > — Mahajan, Dhruv, et al. "Exploring the limits of weakly supervised pretraining." Proceedings of the European conference on computer vision (ECCV). 2018.
 - **Next steps.** I would like to discuss possible next steps:
-  1. Fine-tune the CLIP models on the same data as the VGG (that is, FlickR30K and MS COCO)?
+  1. Fine-tune the CLIP models on the same data as the VGG (that is, Flickr30K and MS COCO)? This step will almost certainly improve the results (on Flickr8K), but it will make for a less realistic scenario.
   2. Train in the embedding space?
