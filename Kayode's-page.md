@@ -14,7 +14,7 @@ Keyword Localisation Scores (BoW, Visual)
 | CNN-Pool | (12.0, 6.0) | (32.3, 10.0) | (17.5, 7.5) |
 | CNN-Attend | (58.1, 31.2) | (68.1, 15.0) | (62.7, 20.3) |
 | CNN-PoolAttend | (30.8, 10.0) | (47.2, 8.0) | (37.3, 8.9) |
-| Masked-in CNN-Attend | 2 | 3 | 4 |
-| Masked-in CNN-PoolAttend | 2 | 3 | 4 |
-| Masked-out CNN-Attend | 2 | 3 | 4 |
-| Masked-out CNN-PoolAttend | 2 | 3 | 4 |
+| Masked-in CNN-Attend | (69.6, 24.7) | (79.2, 21.0) | (74.1, 22.7) |
+| Masked-in CNN-PoolAttend | (47.5, 19.8) | (62.7, 14.7) | (54.0, 16.9) |
+| Masked-out CNN-Attend | (59.2, 19.2) | (57.4, 13.7) | (58.3, 16.0) |
+| Masked-out CNN-PoolAttend | (50.8, 19.3) | (50.2, 12.4) | (50.5, 15.1) |
