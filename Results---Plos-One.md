@@ -42,3 +42,21 @@ Oracle Keyword Localisation Scores (BoW, Visual)
 | Masked-in CNN-PoolAttend | (53.2, 37.7) |
 | Masked-out CNN-Attend | (27.6, 27.5) |
 | Masked-out CNN-PoolAttend | (32.4, 30.2) |
+
+Keyword Spotting Scores (BoW, Visual)
+
+|  | P@10 | P@N | EER |
+|--------|----|---|----|
+| PSC | (80.2, 19.7) | (68.1, 14.0) | (10.0, 35.5) |
+| CNN-Pool | (95.5, 44.4) | (75.0, 28.2) | (6.0, 22.8) |
+| CNN-Attend | (94.5, 44.0) | (81.2, 31.0) | (5.0, 22.0) |
+| CNN-PoolAttend | (92.2, 35.4) | (75.2, 24.7) | (9.6, 26.8) |
+
+Keyword Spotting Localisation Scores (BoW, Visual)
+
+|  | P@10 | P@N | 
+|--------|----|---|
+| PSC | (80.2, 19.7) | (68.1, 14.0) |
+| CNN-Pool | (95.5, 44.4) | (75.0, 28.2) |
+| CNN-Attend | (94.5, 44.0) | (81.2, 31.0) |
+| CNN-PoolAttend | (92.2, 35.4) | (75.2, 24.7) |
