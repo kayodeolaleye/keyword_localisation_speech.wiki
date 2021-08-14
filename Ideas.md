@@ -28,10 +28,10 @@ a friend of mine, who worked along these directions, summarized the difference a
 > * WSOL = in ImageNet-like images (~1 central object instance per image) where you know the image category, find the corresponding bounding box. Since these papers essentially aim to predict the ‘missing’ bounding boxes in imagenet-like images, they use just bbox-overlap based evaluation, instead of full-fledged detector evaluation.
 > * WSOD = learn a detector based on image-wise labels, in complex scenes. The output is a typical object detector, and, the main evaluation is based on mAP, etc (ie. standard detection metrics)
 - **Noisy labels.**
-The visual teach inherently noisy (not everything that visible in the image is uttered and, conversely, not all the uttered words are present in the image).
+The visual teacher is inherently noisy (not everything that is visible in the image is uttered and, conversely, not all the uttered words are present in the image).
 Maybe we should take some explicit steps in modeling the label uncertainty.
-A popular approach seems to be allow updates in the teacher model.
-Here is a quote from a (Li _et al._, 2021), which I was reading recently;
+A popular approach seems to be allow updates of the teacher model.
+Here is a quote from a (Li _et al._, 2021), which I was reading recently:
 > [O]nline distillation [31, 32] simultaneously trains multiple models and use their ensemble as the teacher.
 > Our momentum distillation can be interpreted as a form of online self-distillation, where a temporal ensemble of the student model is used as the teacher.
 > Similar ideas have been explored in semi-supervised learning [33], label noise learning [34], and very recently in contrastive learning [35].
