@@ -8,7 +8,8 @@ Since the language branch can accept arbitrary text, we can in principle retriev
 Differently from the current methodology, we will now need to train models in the embedding space.
 Note that this setup allows for the two languages (the one from the text branch and the one from the audio branch) to be different (as they are coupled through the visual channel),
 so it is approach a suitable for language documentation.
-![](imgs/2021-07-28-clip-herman-kayode.jpg)
+
+<img src="imgs/2021-07-28-clip-herman-kayode.jpg" width="300"></img>
 - **Generalization.** Evaluate how well do our model work on a different dataset, such as Places Audio, SpeechCOCO?
 - **Multi-task learning.**
 Train on both audio–images pairs and audio–text pairs (these can be potentially un-aligned).
