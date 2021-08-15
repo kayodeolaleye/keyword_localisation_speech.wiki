@@ -1,5 +1,5 @@
 - Biweekly meetings:
     - 2021-08-25 · 
     - 2021-08-11 · Evaluating visual models against textual labels · [link](https://github.com/kayodeolaleye/keyword_localisation_speech/wiki/2021-08-11:-Evaluating-visual-models-against-textual-labels)
-- [Kayode's page](https://github.com/kayodeolaleye/keyword_localisation_speech/wiki/Kayode's-page)
+- [Results - Plos One](https://github.com/kayodeolaleye/keyword_localisation_speech/wiki/results-plosone)
 - [Ideas 💡](Ideas)
