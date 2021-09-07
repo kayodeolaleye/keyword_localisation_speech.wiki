@@ -1,4 +1,5 @@
 - Meetings:
+    - `2021-09-08` · More experiments on the audio-to-CLIP model · [link](2021-09-08)
     - `2021-08-25` · Audio to CLIP embedding · [link](2021-08-25)
     - `2021-08-17` · On code refactoring · [link](2021-08-17)
     - `2021-08-11` · Evaluating visual models against textual labels · [link](2021-08-11)
