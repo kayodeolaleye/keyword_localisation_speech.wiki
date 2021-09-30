@@ -47,5 +47,5 @@ Keyword Spotting Localisation Scores (BoW, Visual)
 |--------|----|---|
 | PSC | (65.8, 23.0) | (66.3, 25.3) |
 | CNN-Pool | (15.8, 10.2) | (14.7, 10.8) |
-| CNN-Attend | (69.0, 52.4) | (67.2, 50.5) |
-| CNN-PoolAttend | (42.8, 19.1) | (39.6, 19.8) |
+| CNN-Attend | (65.0, 28.5) | (59.7, 24.4) |
+| CNN-PoolAttend | (41.5, 9.0) | (36.7, 9.4) |
