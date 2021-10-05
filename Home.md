@@ -1,4 +1,5 @@
 - Meetings:
+    - `2021-10-06` · Plos One paper: Qualitative results · [link](2021-10-06)
     - `2021-09-21` · Plos One paper: The keyword spotting task and its variations · [link](2021-09-21)
     - `2021-09-08` · More experiments on the audio-to-CLIP model · [link](2021-09-08)
     - `2021-08-25` · Audio to CLIP embedding · [link](2021-08-25)
