@@ -1,4 +1,5 @@
 - Meetings:
+    - `2021-11-17` · Plos One paper: Revisiting the evaluation · [link](2021-11-17)
     - `2021-11-03` · Plos One paper: Ideas for further results and discussion · [link](2021-11-03)
     - `2021-10-06` · Plos One paper: Qualitative results · [link](2021-10-06)
     - `2021-09-21` · Plos One paper: The keyword spotting task and its variations · [link](2021-09-21)
