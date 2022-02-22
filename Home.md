@@ -1,4 +1,5 @@
 - Meetings:
+    - `2022-02-23` · Experiments on Wav2Vec2 features · [link](2022-02-23)
     - `2022-02-09` · Audio CLIP for language documentation · [link](2022-02-09)
     - `2022-01-26` · New directions · [link](2022-01-26)
     - `2021-11-17` · Plos One paper: Revisiting the evaluation · [link](2021-11-17)
