@@ -1,4 +1,5 @@
 - Meetings:
+    - `2022-03-09` · Evaluating Wav2Vec2 features on the English Flickr8k dataset · [link](2022-03-09)
     - `2022-02-23` · Experiments on Wav2Vec2 features · [link](2022-02-23)
     - `2022-02-09` · Audio CLIP for language documentation · [link](2022-02-09)
     - `2022-01-26` · New directions · [link](2022-01-26)
